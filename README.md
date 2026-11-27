@@ -219,8 +219,7 @@ http://localhost:3000
 
 B.Tech – Computer Science and Engineering (Data Science)
 
-GitHub: [ThVaishnavi](https://github.com/ThVaishnavi)
-
+GitHub: [Dimpesh Kumbhare](https://github.com/dimpesh-kumbhare)
 ---
 
 ⭐ If you find this project interesting, consider giving the repository a star!
